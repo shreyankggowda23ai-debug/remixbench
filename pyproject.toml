@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "remixbench"
+version = "1.0.0"
+description = "Script + hook + stats in, timed caption plan out (SRT/VTT/JSON/HTML preview) for vertical video."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "RemixBench contributors" }]
+keywords = ["video", "captions", "srt", "shorts", "reels", "creator-tools"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+remixbench = "remixbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,11 @@
+{
+  "title": "Ship a reel in 60 seconds",
+  "hook": "I typed one sentence. The reel edited itself.",
+  "script": "Drop in one clip and one sentence. The captions time themselves, the hook lands in two seconds, and the stats get their own beat. No timeline wrestling, no guessing where text is safe. You review the plan, press render, and post.",
+  "stats": [
+    { "label": "cues timed automatically", "value": "24" },
+    { "label": "seconds of timeline fiddling", "value": "0" }
+  ],
+  "cta": "Try it: remixbench demo",
+  "words_per_cue": 5
+}
